@@ -2,5 +2,5 @@
 title: Septfonds
 url: /septfonds/
 latitude: 44.177
-longitude: 1.62
+longitude: 1.619
 ---

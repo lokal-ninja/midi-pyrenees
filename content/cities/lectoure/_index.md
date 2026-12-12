@@ -1,6 +1,6 @@
 ---
 title: Lectoure
 url: /lectoure/
-latitude: 43.934
-longitude: 0.627
+latitude: 43.917
+longitude: 0.628
 ---

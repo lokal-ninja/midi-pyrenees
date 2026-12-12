@@ -1,6 +1,6 @@
 ---
 title: Pavie
 url: /pavie/
-latitude: 43.616
-longitude: 0.576
+latitude: 43.62
+longitude: 0.578
 ---
